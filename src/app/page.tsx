@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getAllExams, getTotalStats } from '@/lib/questions'
+import { ExamScoreBadge } from '@/components/ExamScoreBadge'
 
 export const metadata: Metadata = {
   title: 'AWS Cloud Practitioner Practice Exams',
@@ -91,6 +92,7 @@ export default function HomePage() {
                         {exam.title}
                       </p>
                       <p className="text-sm text-slate-500 mt-0.5">{exam.questionCount} questions</p>
+                      <ExamScoreBadge examId={exam.id} />
                     </div>
                     <span className="text-slate-600 group-hover:text-sky-400 transition-colors">→</span>
                   </Link>
@@ -116,6 +118,7 @@ export default function HomePage() {
                         {exam.title}
                       </p>
                       <p className="text-sm text-slate-600 mt-0.5">{exam.questionCount} questions</p>
+                      <ExamScoreBadge examId={exam.id} />
                     </div>
                     <span className="rounded-full bg-amber-500/10 px-2 py-0.5 text-xs text-amber-400 ring-1 ring-amber-500/20">
                       Unlock
