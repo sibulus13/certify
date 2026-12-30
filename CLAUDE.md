@@ -20,7 +20,8 @@ Extends global CLAUDE.md. Global Autonomous Execution Contract applies in full.
 ## Production URLs
 
 - **App**: https://certify-swart.vercel.app
-- **Supabase project**: wfwzxlrdjnwtvycvuwpg (ca-central-1, org: sib)
+- **Database**: Neon Postgres through the Vercel Marketplace (`DATABASE_URL`), since 2026-06-12 (`docs/FREE_TIER_ARCHITECTURE_AUDIT.md`)
+- **Old Supabase project**: wfwzxlrdjnwtvycvuwpg, unused by the code, paused 2026-12-29 (resumable for 1 year); the `SUPABASE_*` settings left on Vercel are dead
 - **Vercel project**: prj_FrEuWb35NJvDY3qyrXoNByaaVFX2 (team: sibulus13s-projects)
 
 ## Milestone gates (must pass before commit)
